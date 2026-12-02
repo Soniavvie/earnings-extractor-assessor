@@ -1824,5 +1824,137 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/rubrikinc-991pressrelease1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/0001943896-26-000063-index.htm",
     "saved_at": "2026-12-02T06:08:30+08:00"
+  },
+  {
+    "cik": "1318484",
+    "company": "Citi Trends Inc",
+    "accession": "0001104659-26-133049",
+    "release_date": "2026-12-01",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 212.647,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 212,647"
+      },
+      "operating_income": {
+        "value": -6.775,
+        "unit": "USD millions",
+        "quote": "Income (loss) from operations | (6,775 | )"
+      },
+      "net_income": {
+        "value": -6.354,
+        "unit": "USD millions",
+        "quote": "Net income (loss) | $ | (6,354 | )"
+      },
+      "diluted_eps": {
+        "value": -0.78,
+        "unit": "USD per share",
+        "quote": "Diluted net income (loss) per common share | $ | (0.78 | )"
+      }
+    },
+    "guidance": {
+      "text": "For fiscal 2026 the company expects comparable store sales growth of 9% to 10% and total sales growth of 10% to 11%.",
+      "quote": "Expecting full year comparable store sales growth in the range of 9% to 10%. Total sales growth is expected to be 10% to 11% for the year"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says comparable store sales rose 7.3% in the quarter, the ninth quarter of growth in a row.",
+        "quote": "I am pleased to report another strong quarter, with comparable store sales increasing 7.3%, or 18.1% on a two-year basis, marking our ninth consecutive quarter of comparable store sales growth."
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "Gross margin rose 110 basis points to 40.0% on better merchandise margin and lower shrink.",
+        "quote": "Gross margin of 40.0% an increase of 110 basis points vs. Q3 2025 due to improved merchandise margin and investments to reduce shrink, slightly offset by higher freight due to increased fuel surcharges"
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO says the holiday season has started well and the company is confident about it.",
+        "quote": "Our holiday season is off to a good start following a strong Thanksgiving week and we remain confident in the season ahead."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls the quarter strong, says the holiday season is off to a good start and says the company remains confident."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1318484-0001104659-26-133049.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1318484/000110465926133049/tm2630856d1_ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1318484/000110465926133049/0001104659-26-133049-index.htm",
+    "saved_at": "2026-12-03T06:08:37+08:00"
+  },
+  {
+    "cik": "1967649",
+    "company": "Vestis Corp",
+    "accession": "0001628280-26-076329",
+    "release_date": "2026-12-01",
+    "period_end": "2026-10-02",
+    "period_label": "quarter ended 2 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 661.816,
+        "unit": "USD millions",
+        "quote": "Revenue | $ | 661,816"
+      },
+      "operating_income": {
+        "value": 44.552,
+        "unit": "USD millions",
+        "quote": "Operating Income | 44,552"
+      },
+      "net_income": {
+        "value": 15.673,
+        "unit": "USD millions",
+        "quote": "Net (Loss) Income | $ | 15,673"
+      },
+      "diluted_eps": {
+        "value": 0.12,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 0.12"
+      }
+    },
+    "guidance": {
+      "text": "For fiscal 2027 the company expects revenue growth of flat to 3%.",
+      "quote": "The Company expects fiscal 2027 revenue growth to be in a range of flat to 3%, reflecting the benefit of commercial investments in the business."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says fourth-quarter revenue grew on a comparable week basis, the first revenue growth in over two years.",
+        "quote": "Importantly, fourth quarter revenue grew year-over-year on a comparable week basis, our first quarter of revenue growth in more than two years."
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "The CEO says cost cuts and pricing discipline lifted Adjusted EBITDA by 22% in fiscal 2026.",
+        "quote": "Together, these actions delivered Adjusted EBITDA* growth of 22% for fiscal 2026."
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "The CEO says the progress in fiscal 2026 lays the base for further margin expansion in fiscal 2027.",
+        "quote": "The progress our team made in fiscal 2026 establishes the foundation for continued margin expansion in fiscal 2027."
+      },
+      {
+        "id": "M4",
+        "topic": "other",
+        "claim": "The CFO says the company repaid $111 million of debt in fiscal 2026 from free cash flow.",
+        "quote": "During fiscal 2026, we leveraged strong Free Cash Flow* to repay $111 million of debt."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO and CFO speak of disciplined execution, the first revenue growth in two years and continued margin expansion."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1967649-0001628280-26-076329.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1967649/000162828026076329/vstsq4fy26earningsrelease-.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1967649/000162828026076329/0001628280-26-076329-index.htm",
+    "saved_at": "2026-12-03T06:08:37+08:00"
   }
 ]
