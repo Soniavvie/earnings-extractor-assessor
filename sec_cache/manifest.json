@@ -1,123 +1,137 @@
 {
-  "fetched_at": "2026-12-01T18:09:22+08:00",
+  "fetched_at": "2026-12-03T00:45:30+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-11-29",
-    "end": "2026-12-01",
+    "start": "2026-12-01",
+    "end": "2026-12-02",
     "first_run": false,
     "note": null
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 15,
-  "answered": 15,
+  "requests": 17,
+  "answered": 17,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-29&enddt=2026-12-01",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-01&enddt=2026-12-02",
       "ok": true,
-      "detail": "HTTP 200, 6 KB in 1255 ms"
+      "detail": "HTTP 200, 18 KB in 814 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 149 KB in 28 ms"
+      "detail": "HTTP 200, 148 KB in 248 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 30 ms"
+      "detail": "HTTP 200, 156 KB in 210 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 31 ms"
+      "detail": "HTTP 200, 153 KB in 207 ms"
     },
     {
-      "name": "Quantum Space, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/2145371/000121390026124660/index.json",
+      "name": "Citi Trends Inc filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318484/000110465926133049/index.json",
       "ok": true,
-      "detail": "HTTP 200, 4 KB in 88 ms"
+      "detail": "HTTP 200, 1 KB in 65 ms"
     },
     {
-      "name": "Quantum Space, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/2145371/000121390026124660/ea031258801ex99-1.htm",
+      "name": "Citi Trends Inc press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318484/000110465926133049/tm2630856d1_ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 405 KB in 41 ms"
+      "detail": "HTTP 200, 177 KB in 173 ms"
     },
     {
-      "name": "Rubrik, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/index.json",
+      "name": "Vestis Corp filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1967649/000162828026076329/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 35 ms"
+      "detail": "HTTP 200, 4 KB in 52 ms"
     },
     {
-      "name": "Rubrik, Inc. filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/0001943896-26-000063-index.htm",
+      "name": "Vestis Corp filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/1967649/000162828026076329/0001628280-26-076329-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 9 KB in 59 ms"
+      "detail": "HTTP 200, 18 KB in 86 ms"
     },
     {
-      "name": "Rubrik, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/rubrikinc-991pressrelease1.htm",
+      "name": "Vestis Corp press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1967649/000162828026076329/vstsq4fy26earningsrelease-.htm",
       "ok": true,
-      "detail": "HTTP 200, 299 KB in 56 ms"
+      "detail": "HTTP 200, 408 KB in 90 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 42 ms"
+      "detail": "HTTP 200, 3,175 KB in 317 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 31 ms"
+      "detail": "HTTP 200, 4,447 KB in 389 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 30 ms"
+      "detail": "HTTP 200, 2,745 KB in 292 ms"
     },
     {
-      "name": "Quantum Space, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002145371.json",
+      "name": "Citi Trends Inc company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318484.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 157 ms"
+      "detail": "HTTP 200, 2,134 KB in 294 ms"
     },
     {
-      "name": "Rubrik, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001943896.json",
+      "name": "Vestis Corp company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001967649.json",
       "ok": true,
-      "detail": "HTTP 200, 562 KB in 367 ms"
+      "detail": "HTTP 200, 766 KB in 343 ms"
     },
     {
       "name": "HP INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000047217.json",
       "ok": true,
-      "detail": "HTTP 200, 4,841 KB in 105 ms"
+      "detail": "HTTP 200, 4,841 KB in 403 ms"
+    },
+    {
+      "name": "Quantum Space, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002145371.json",
+      "ok": true,
+      "detail": "HTTP 200, 1 KB in 206 ms"
+    },
+    {
+      "name": "Rubrik, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001943896.json",
+      "ok": true,
+      "detail": "HTTP 200, 562 KB in 215 ms"
     }
   ],
   "files": [
     "data.sec.gov_api_xbrl_companyfacts_CIK0000047217.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001318484.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001943896.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001967649.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0002145371.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
-    "www.sec.gov_Archives_edgar_data_1943896_000194389626000063_0001943896-26-000063-index.htm",
-    "www.sec.gov_Archives_edgar_data_1943896_000194389626000063_index.json",
-    "www.sec.gov_Archives_edgar_data_1943896_000194389626000063_rubrikinc-991pressrelease1.htm",
-    "www.sec.gov_Archives_edgar_data_2145371_000121390026124660_ea031258801ex99-1.htm",
-    "www.sec.gov_Archives_edgar_data_2145371_000121390026124660_index.json"
+    "www.sec.gov_Archives_edgar_data_1318484_000110465926133049_index.json",
+    "www.sec.gov_Archives_edgar_data_1318484_000110465926133049_tm2630856d1_ex99-1.htm",
+    "www.sec.gov_Archives_edgar_data_1967649_000162828026076329_0001628280-26-076329-index.htm",
+    "www.sec.gov_Archives_edgar_data_1967649_000162828026076329_index.json",
+    "www.sec.gov_Archives_edgar_data_1967649_000162828026076329_vstsq4fy26earningsrelease-.htm"
   ]
 }
