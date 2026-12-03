@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-03T00:59:45+08:00",
+  "fetched_at": "2026-12-04T04:58:35+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-01",
-    "end": "2026-12-02",
+    "start": "2026-12-02",
+    "end": "2026-12-03",
     "first_run": false,
     "note": null
   },
@@ -14,124 +14,124 @@
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-01&enddt=2026-12-02",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-02&enddt=2026-12-03",
       "ok": true,
-      "detail": "HTTP 200, 18 KB in 315 ms"
+      "detail": "HTTP 200, 23 KB in 305 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 46 ms"
+      "detail": "HTTP 200, 148 KB in 200 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 15 ms"
+      "detail": "HTTP 200, 156 KB in 186 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 17 ms"
+      "detail": "HTTP 200, 153 KB in 166 ms"
     },
     {
-      "name": "Citi Trends Inc filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1318484/000110465926133049/index.json",
+      "name": "Victoria's Secret & Co. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000029/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 277 ms"
+      "detail": "HTTP 200, 1 KB in 76 ms"
     },
     {
-      "name": "Citi Trends Inc press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1318484/000110465926133049/tm2630856d1_ex99-1.htm",
+      "name": "Victoria's Secret & Co. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000029/ex991vsxyq32026earningsrel.htm",
       "ok": true,
-      "detail": "HTTP 200, 177 KB in 85 ms"
+      "detail": "HTTP 200, 209 KB in 97 ms"
     },
     {
-      "name": "Vestis Corp filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1967649/000162828026076329/index.json",
+      "name": "New Concept Energy, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/105744/000121465926014997/index.json",
       "ok": true,
-      "detail": "HTTP 200, 4 KB in 543 ms"
+      "detail": "HTTP 200, 1 KB in 69 ms"
     },
     {
-      "name": "Vestis Corp filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/1967649/000162828026076329/0001628280-26-076329-index.htm",
+      "name": "New Concept Energy, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/105744/000121465926014997/ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 18 KB in 71 ms"
-    },
-    {
-      "name": "Vestis Corp press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1967649/000162828026076329/vstsq4fy26earningsrelease-.htm",
-      "ok": true,
-      "detail": "HTTP 200, 408 KB in 105 ms"
+      "detail": "HTTP 200, 48 KB in 72 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 24 ms"
+      "detail": "HTTP 200, 3,175 KB in 412 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 26 ms"
+      "detail": "HTTP 200, 4,447 KB in 744 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 87 ms"
+      "detail": "HTTP 200, 2,745 KB in 355 ms"
     },
     {
-      "name": "Citi Trends Inc company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318484.json",
+      "name": "Victoria's Secret & Co. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001856437.json",
       "ok": true,
-      "detail": "HTTP 200, 2,134 KB in 509 ms"
+      "detail": "HTTP 200, 1,214 KB in 393 ms"
     },
     {
-      "name": "Vestis Corp company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001967649.json",
+      "name": "New Concept Energy, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000105744.json",
       "ok": true,
-      "detail": "HTTP 200, 766 KB in 362 ms"
+      "detail": "HTTP 200, 1,371 KB in 754 ms"
     },
     {
       "name": "HP INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000047217.json",
       "ok": true,
-      "detail": "HTTP 200, 4,841 KB in 19 ms"
+      "detail": "HTTP 200, 4,841 KB in 412 ms"
     },
     {
       "name": "Quantum Space, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002145371.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 125 ms"
+      "detail": "HTTP 200, 1 KB in 326 ms"
     },
     {
       "name": "Rubrik, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001943896.json",
       "ok": true,
-      "detail": "HTTP 200, 562 KB in 227 ms"
+      "detail": "HTTP 200, 606 KB in 255 ms"
+    },
+    {
+      "name": "Citi Trends Inc company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318484.json",
+      "ok": true,
+      "detail": "HTTP 200, 2,134 KB in 451 ms"
     }
   ],
   "files": [
     "data.sec.gov_api_xbrl_companyfacts_CIK0000047217.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000105744.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001318484.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001856437.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001943896.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001967649.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0002145371.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
-    "www.sec.gov_Archives_edgar_data_1318484_000110465926133049_index.json",
-    "www.sec.gov_Archives_edgar_data_1318484_000110465926133049_tm2630856d1_ex99-1.htm",
-    "www.sec.gov_Archives_edgar_data_1967649_000162828026076329_0001628280-26-076329-index.htm",
-    "www.sec.gov_Archives_edgar_data_1967649_000162828026076329_index.json",
-    "www.sec.gov_Archives_edgar_data_1967649_000162828026076329_vstsq4fy26earningsrelease-.htm"
+    "www.sec.gov_Archives_edgar_data_105744_000121465926014997_ex99_1.htm",
+    "www.sec.gov_Archives_edgar_data_105744_000121465926014997_index.json",
+    "www.sec.gov_Archives_edgar_data_1856437_000185643726000029_ex991vsxyq32026earningsrel.htm",
+    "www.sec.gov_Archives_edgar_data_1856437_000185643726000029_index.json"
   ]
 }
