@@ -2063,5 +2063,137 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1808997/000180899726000060/aout-20261202xexx991.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1808997/000180899726000060/0001808997-26-000060-index.htm",
     "saved_at": "2026-12-04T06:08:26+08:00"
+  },
+  {
+    "cik": "1005731",
+    "company": "IDT CORP",
+    "accession": "0001437749-26-038838",
+    "release_date": "2026-12-03",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 347.639,
+        "unit": "USD millions",
+        "quote": "Revenue | $ | 347,639"
+      },
+      "operating_income": {
+        "value": 37.192,
+        "unit": "USD millions",
+        "quote": "Income from operations | 37,192"
+      },
+      "net_income": {
+        "value": 27.716,
+        "unit": "USD millions",
+        "quote": "Net income attributable to IDT Corporation | $ | 27,716"
+      },
+      "diluted_eps": {
+        "value": 1.11,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 1.11"
+      }
+    },
+    "guidance": {
+      "text": "IDT reaffirms its FY 2027 outlook of gross profit of $545 to $555 million and Adjusted EBITDA of $176 to $180 million, and expects results toward the top of those ranges.",
+      "quote": "IDT reaffirms its previously provided growth outlook for FY 2027: consolidated gross profit of $545 to $555 million and Adjusted EBITDA of $176 to $180 million, and expects results to trend toward the top of their respective ranges."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says IDT had its highest quarterly revenue and fastest revenue growth since fiscal 2022, with record gross profit.",
+        "quote": "IDT delivered its highest quarterly revenue – and fastest revenue growth – since fiscal 2022, alongside record gross profit, Adjusted EBITDA and Non-GAAP EPS."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CEO says the BOSS Money segment grew strongly, with digital channel transactions and revenue both up 20%.",
+        "quote": "Our money transfer business, which we are now reporting in a new BOSS Money segment, again grew strongly with 20% increases in digital channel transactions and revenue as consumers continue to migrate from retail to digital origination."
+      },
+      {
+        "id": "M3",
+        "topic": "profit",
+        "claim": "The CEO says net2phone's annualised quarterly revenue passed $100 million and its income from operations rose 31%.",
+        "quote": "net2phone's annualized quarterly revenue exceeded $100 million for the first time this quarter while income from operations increased 31% year over year."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The company reaffirms its FY 2027 outlook and expects results near the top of the ranges.",
+        "quote": "IDT reaffirms its previously provided growth outlook for FY 2027: consolidated gross profit of $545 to $555 million and Adjusted EBITDA of $176 to $180 million, and expects results to trend toward the top of their respective ranges."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO stresses record gross profit and the fastest revenue growth since fiscal 2022, and the outlook is reaffirmed toward the top of its ranges."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1005731-0001437749-26-038838.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926038838/ex_998326.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926038838/0001437749-26-038838-index.htm",
+    "saved_at": "2026-12-05T06:08:39+08:00"
+  },
+  {
+    "cik": "1583708",
+    "company": "SentinelOne, Inc.",
+    "accession": "0001583708-26-000062",
+    "release_date": "2026-12-03",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 314.676,
+        "unit": "USD millions",
+        "quote": "Revenue | $ | 314,676"
+      },
+      "operating_income": {
+        "value": -41.259,
+        "unit": "USD millions",
+        "quote": "Loss from operations | (41,259)"
+      },
+      "net_income": {
+        "value": -40.753,
+        "unit": "USD millions",
+        "quote": "Net loss | $ | (40,753)"
+      },
+      "diluted_eps": {
+        "value": -0.12,
+        "unit": "USD per share",
+        "quote": "Net loss per share attributable to Class A and Class B common stockholders, basic and diluted | $ | (0.12)"
+      }
+    },
+    "guidance": {
+      "text": "SentinelOne guides to revenue of $326 million for the fourth quarter and $1.209 billion for fiscal year 2027.",
+      "quote": "Revenue | $326 million | $1.209 billion"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The CEO calls Q3 solid, with record third-quarter net new ARR and record profitability.",
+        "quote": "Q3 was another solid quarter for SentinelOne, with record third-quarter net new ARR and record profitability, as more organizations consolidate on Singularity to secure the AI era"
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CFO says results beat guidance on all metrics, with 22% revenue growth and a record 14% non-GAAP operating margin.",
+        "quote": "Our third-quarter results exceeded guidance across all top- and bottom-line metrics, with 22% revenue growth, 21% ARR growth, and a record 14% non-GAAP operating margin"
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CFO says the company is raising its full-year revenue and operating income outlook.",
+        "quote": "We are delivering durable growth at scale with significant operating leverage, and we are raising our revenue and operating income outlook for the fiscal year."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO and CFO speak of record profitability, results above guidance and a raised full-year outlook."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1583708-0001583708-26-000062.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000062/sentineloneq327exhibit991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000062/0001583708-26-000062-index.htm",
+    "saved_at": "2026-12-05T06:08:39+08:00"
   }
 ]
