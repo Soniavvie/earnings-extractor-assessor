@@ -2362,5 +2362,124 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/tol-10312026x8kexh991.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/0000794170-26-000118-index.htm",
     "saved_at": "2026-12-09T06:07:38+08:00"
+  },
+  {
+    "cik": "863894",
+    "company": "VERU INC.",
+    "accession": "0001437749-26-039143",
+    "release_date": "2026-12-08",
+    "period_end": "2026-09-30",
+    "period_label": "no quarterly results (full-year figures only, year ended 30 September 2026)",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "other",
+        "claim": "The CEO says the Phase 2b PLATEAU study was over-enrolled, reaching 239 patients, 39 more than targeted.",
+        "quote": "We expeditiously over enrolled our Phase 2b PLATEAU clinical study, exceeding our targeted enrollment by 39 patients to a total of 239 patients."
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "The CEO expects interim PLATEAU results in the first quarter of calendar 2027 and final topline data in the fourth quarter of 2027.",
+        "quote": "we are on track to report the Phase 2b PLATEAU clinical study interim analysis results in the first quarter of calendar year 2027, with final topline clinical data expected in the fourth quarter of calendar year 2027."
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "Research and development expenses fell to $12.9 million from $15.6 million.",
+        "quote": "Research and development expenses decreased to $12.9 million from $15.6 million"
+      },
+      {
+        "id": "M4",
+        "topic": "profit",
+        "claim": "The net loss fell to $21.6 million, or $0.96 per share, from $22.7 million, or $1.55 per share.",
+        "quote": "Net loss decreased to $21.6 million, or $0.96 per share, compared to $22.7 million, or $1.55 per share"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO speaks of significant progress over the year and says he is excited by the preclinical sabizabulin data."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/863894-0001437749-26-039143.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/863894/000143774926039143/ex_1016689.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/863894/000143774926039143/0001437749-26-039143-index.htm",
+    "saved_at": "2026-12-10T06:07:37+08:00"
+  },
+  {
+    "cik": "746598",
+    "company": "BRADY CORP",
+    "accession": "0000746598-26-000060",
+    "release_date": "2026-12-08",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 726.431,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 726,431"
+      },
+      "operating_income": {
+        "value": 56.1,
+        "unit": "USD millions",
+        "quote": "Operating income | 56,100"
+      },
+      "net_income": {
+        "value": 58.963,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 58,963"
+      },
+      "diluted_eps": {
+        "value": 1.24,
+        "unit": "USD per share",
+        "quote": "Earnings per diluted Class A Nonvoting Common Share was $1.24 compared to $1.13 in the same quarter last year."
+      }
+    },
+    "guidance": {
+      "text": "Brady reaffirms GAAP diluted EPS per Class A Nonvoting share of $3.56 to $4.01 for the year ending 31 July 2027.",
+      "quote": "GAAP earnings per diluted Class A Nonvoting Common Share | $3.56 to $4.01 per share"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says the core IDS business grew organic sales by 9.0% in a strong quarter.",
+        "quote": "We delivered a strong quarter to begin fiscal year 2027, marked by meaningful progress on our growth strategy and continued strength in our core IDS business, where we achieved organic sales growth of 9.0%"
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "The CEO says IDS gross profit margin rose to 53.2% from 51.5% a year earlier.",
+        "quote": "gross profit margin increased to 53.2% in the IDS business compared to 51.5% in the same quarter last year"
+      },
+      {
+        "id": "M3",
+        "topic": "revenue",
+        "claim": "The CEO says IPS sales rose 5.6% year on year in the first quarter of ownership.",
+        "quote": "The IPS business increased sales 5.6% year-over-year in our first quarter of ownership"
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CFO says the company is on track for its full-year Adjusted EPS guidance, including about $0.80 from IPS.",
+        "quote": "we are on track to achieve our full-year Adjusted EPS* guidance, including the expected $0.80 contribution from the IPS business."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls the quarter strong and the CFO speaks of continued strong momentum and being on track for guidance."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/746598-0000746598-26-000060.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/746598/000074659826000060/exhibit991pressrelease1031.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/746598/000074659826000060/0000746598-26-000060-index.htm",
+    "saved_at": "2026-12-10T06:07:37+08:00"
   }
 ]
