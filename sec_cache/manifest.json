@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T17:29:18+08:00",
+  "fetched_at": "2026-12-10T17:56:02+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,19 +16,19 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-09&enddt=2026-12-10",
       "ok": true,
-      "detail": "HTTP 200, 16 KB in 300 ms"
+      "detail": "HTTP 200, 16 KB in 130 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 32 ms"
+      "detail": "HTTP 200, 148 KB in 37 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 44 ms"
+      "detail": "HTTP 200, 156 KB in 59 ms"
     },
     {
       "name": "Meta Platforms filings list",
@@ -40,85 +40,85 @@
       "name": "KEWAUNEE SCIENTIFIC CORP /DE/ filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/55529/000005552926000042/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 35 ms"
+      "detail": "HTTP 200, 1 KB in 466 ms"
     },
     {
       "name": "KEWAUNEE SCIENTIFIC CORP /DE/ filing index page",
       "url": "https://www.sec.gov/Archives/edgar/data/55529/000005552926000042/0000055529-26-000042-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 82 ms"
+      "detail": "HTTP 200, 10 KB in 159 ms"
     },
     {
       "name": "KEWAUNEE SCIENTIFIC CORP /DE/ press release",
       "url": "https://www.sec.gov/Archives/edgar/data/55529/000005552926000042/prfy27q2earningsrelease.htm",
       "ok": true,
-      "detail": "HTTP 200, 189 KB in 106 ms"
+      "detail": "HTTP 200, 189 KB in 71 ms"
     },
     {
       "name": "Perma-Pipe International Holdings, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/914122/000143774926039193/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 97 ms"
+      "detail": "HTTP 200, 1 KB in 230 ms"
     },
     {
       "name": "Perma-Pipe International Holdings, Inc. filing index page",
       "url": "https://www.sec.gov/Archives/edgar/data/914122/000143774926039193/0001437749-26-039193-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 39 ms"
+      "detail": "HTTP 200, 10 KB in 48 ms"
     },
     {
       "name": "Perma-Pipe International Holdings, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/914122/000143774926039193/ex_1016139.htm",
       "ok": true,
-      "detail": "HTTP 200, 139 KB in 71 ms"
+      "detail": "HTTP 200, 139 KB in 115 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 112 ms"
+      "detail": "HTTP 200, 3,175 KB in 44 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 62 ms"
+      "detail": "HTTP 200, 4,447 KB in 27 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 45 ms"
+      "detail": "HTTP 200, 2,745 KB in 25 ms"
     },
     {
       "name": "KEWAUNEE SCIENTIFIC CORP /DE/ company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000055529.json",
       "ok": true,
-      "detail": "HTTP 200, 2,670 KB in 485 ms"
+      "detail": "HTTP 200, 2,670 KB in 225 ms"
     },
     {
       "name": "Perma-Pipe International Holdings, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000914122.json",
       "ok": true,
-      "detail": "HTTP 200, 3,381 KB in 1079 ms"
+      "detail": "HTTP 200, 3,381 KB in 247 ms"
     },
     {
       "name": "Quantum Space, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002145371.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 100 ms"
+      "detail": "HTTP 200, 1 KB in 169 ms"
     },
     {
       "name": "Citi Trends Inc company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318484.json",
       "ok": true,
-      "detail": "HTTP 200, 2,164 KB in 442 ms"
+      "detail": "HTTP 200, 2,164 KB in 209 ms"
     },
     {
       "name": "IDT CORP company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001005731.json",
       "ok": true,
-      "detail": "HTTP 200, 3,290 KB in 416 ms"
+      "detail": "HTTP 200, 3,290 KB in 339 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -130,25 +130,25 @@
       "name": "VIRCO MFG CORPORATION company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000751365.json",
       "ok": true,
-      "detail": "HTTP 200, 2,660 KB in 419 ms"
+      "detail": "HTTP 200, 2,660 KB in 330 ms"
     },
     {
       "name": "Toll Brothers, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000794170.json",
       "ok": true,
-      "detail": "HTTP 200, 3,693 KB in 695 ms"
+      "detail": "HTTP 200, 3,693 KB in 28 ms"
     },
     {
       "name": "VERU INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000863894.json",
       "ok": true,
-      "detail": "HTTP 200, 2,752 KB in 365 ms"
+      "detail": "HTTP 200, 2,752 KB in 198 ms"
     },
     {
       "name": "BRADY CORP company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000746598.json",
       "ok": true,
-      "detail": "HTTP 200, 3,454 KB in 696 ms"
+      "detail": "HTTP 200, 3,454 KB in 678 ms"
     }
   ],
   "files": [
