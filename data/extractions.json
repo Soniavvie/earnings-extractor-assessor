@@ -2481,5 +2481,131 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/746598/000074659826000060/exhibit991pressrelease1031.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/746598/000074659826000060/0000746598-26-000060-index.htm",
     "saved_at": "2026-12-10T06:07:37+08:00"
+  },
+  {
+    "cik": "55529",
+    "company": "KEWAUNEE SCIENTIFIC CORP /DE/",
+    "accession": "0000055529-26-000042",
+    "release_date": "2026-12-09",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 65.26,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 65,260"
+      },
+      "operating_income": {
+        "value": 3.342,
+        "unit": "USD millions",
+        "quote": "Operating profit | 3,342"
+      },
+      "net_income": {
+        "value": 2.235,
+        "unit": "USD millions",
+        "quote": "Net earnings attributable to Kewaunee Scientific Corporation | $ | 2,235"
+      },
+      "diluted_eps": {
+        "value": 0.76,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 0.76"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "outlook",
+        "claim": "The CEO says current market conditions remain challenging for near-term results, but the long-term outlook is unchanged.",
+        "quote": "While current market conditions remain challenging to our near-term results, our positive long-term outlook is unchanged."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CEO says project bidding is strong but customers are delaying decisions because of geopolitical uncertainty.",
+        "quote": "Project bidding continues to be strong, however, delays in decision making due to ongoing geopolitical uncertainty continue."
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The CEO says the company is focused on managing its cost structure and driving productivity.",
+        "quote": "We are maintaining our focus on managing our cost structure and driving productivity through our operating actions while carefully allocating capital to opportunities that can strengthen our competitive position."
+      }
+    ],
+    "tone": {
+      "label": "cautious",
+      "reason": "The CEO calls near-term market conditions challenging and notes delayed customer decisions, while keeping a positive long-term outlook."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/55529-0000055529-26-000042.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/55529/000005552926000042/prfy27q2earningsrelease.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/55529/000005552926000042/0000055529-26-000042-index.htm",
+    "saved_at": "2026-12-11T06:08:30+08:00"
+  },
+  {
+    "cik": "914122",
+    "company": "Perma-Pipe International Holdings, Inc.",
+    "accession": "0001437749-26-039193",
+    "release_date": "2026-12-09",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 71.348,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 71,348"
+      },
+      "operating_income": {
+        "value": 12.38,
+        "unit": "USD millions",
+        "quote": "Income from operations | 12,380"
+      },
+      "net_income": {
+        "value": 7.498,
+        "unit": "USD millions",
+        "quote": "Net income attributable to common stock | $ | 7,498"
+      },
+      "diluted_eps": {
+        "value": 0.91,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 0.91"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says the quarter showed broad-based growth, with both MENA and North America contributing.",
+        "quote": "Our third quarter results reflect broad-based growth, with both MENA and North America contributing,"
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CEO says net sales grew 17% to $71.3 million, gross profit rose to $22.9 million and net income attributable to common stock rose 19% to $7.5 million.",
+        "quote": "Net sales grew 17% to $71.3 million; gross profit rose to $22.9 million; and net income attributable to common stock increased 19% to $7.5 million."
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The CEO says the results absorbed higher input and logistics costs on fixed-price contracts awarded earlier in the year.",
+        "quote": "Importantly, we achieved these results while absorbing higher input and logistics costs on fixed-price contracts awarded earlier in the year."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO expects to bring the India joint venture into operation and advance expansions in Texas and Saudi Arabia in fiscal 2027.",
+        "quote": "In fiscal 2027, we expect to bring our India joint venture into operation and advance our expansions in Texas and Saudi Arabia."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO describes broad-based growth, higher profit and new facilities, and mentions cost pressure only as something absorbed."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/914122-0001437749-26-039193.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/914122/000143774926039193/ex_1016139.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/914122/000143774926039193/0001437749-26-039193-index.htm",
+    "saved_at": "2026-12-11T06:08:30+08:00"
   }
 ]
