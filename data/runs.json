@@ -6980,5 +6980,210 @@
       }
     ],
     "offline": false
+  },
+  {
+    "run_at": "2026-12-11T06:37:41+08:00",
+    "agent": "assessor",
+    "brief": "briefs/2026-12-11-assess.md",
+    "brief_checked": true,
+    "sources": {
+      "ok": 9,
+      "total": 10,
+      "failures": [
+        {
+          "name": "SABINE ROYALTY TRUST company facts",
+          "detail": "blocked_by_routine_network: data.sec.gov (the network proxy answered 403)"
+        }
+      ]
+    },
+    "counts": {
+      "to_assess": 10,
+      "checked": 10,
+      "rechecks": 8,
+      "confirmed": 7,
+      "mismatch": 0,
+      "cannot_check": 33
+    },
+    "companies": [
+      {
+        "cik": "2145371",
+        "company": "Quantum Space, Inc.",
+        "accession": "0001213900-26-124660",
+        "period_label": "no quarterly results (exhibit 99.1 holds annual statements for 2025)",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 0,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 3
+        }
+      },
+      {
+        "cik": "1318484",
+        "company": "Citi Trends Inc",
+        "accession": "0001104659-26-133049",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": true,
+        "confirmed": 4,
+        "mismatch": 0,
+        "cannot_check": 0,
+        "claims_match": 3,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "1005731",
+        "company": "IDT CORP",
+        "accession": "0001437749-26-038838",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 4,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      },
+      {
+        "cik": "710752",
+        "company": "SABINE ROYALTY TRUST",
+        "accession": "0001193125-26-487939",
+        "period_label": "monthly distribution based on September 2026 production",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 2,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 3
+        }
+      },
+      {
+        "cik": "751365",
+        "company": "VIRCO MFG CORPORATION",
+        "accession": "0001628280-26-077670",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 3,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      },
+      {
+        "cik": "794170",
+        "company": "Toll Brothers, Inc.",
+        "accession": "0000794170-26-000118",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 4,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "863894",
+        "company": "VERU INC.",
+        "accession": "0001437749-26-039143",
+        "period_label": "no quarterly results (full-year figures only, year ended 30 September 2026)",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 2,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 3
+        }
+      },
+      {
+        "cik": "746598",
+        "company": "BRADY CORP",
+        "accession": "0000746598-26-000060",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 3,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "55529",
+        "company": "KEWAUNEE SCIENTIFIC CORP /DE/",
+        "accession": "0000055529-26-000042",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": false,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 3,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      },
+      {
+        "cik": "914122",
+        "company": "Perma-Pipe International Holdings, Inc.",
+        "accession": "0001437749-26-039193",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": false,
+        "confirmed": 3,
+        "mismatch": 0,
+        "cannot_check": 1,
+        "claims_match": 3,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      }
+    ],
+    "headline": "Checked 10 extractions: 7 figures confirmed, 0 mismatches, 33 cannot check.",
+    "radar_check": {
+      "watch_run_at": "2026-12-11T06:08:30+08:00",
+      "watch_brief": "briefs/2026-12-11-watch.md",
+      "brief_says": 22,
+      "saved_for_run": 22,
+      "match": true
+    },
+    "offline": false
   }
 ]
