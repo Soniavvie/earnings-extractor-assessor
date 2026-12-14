@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T17:28:55+08:00",
+  "fetched_at": "2026-12-14T17:40:15+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,19 +16,19 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-10&enddt=2026-12-14",
       "ok": true,
-      "detail": "HTTP 200, 19 KB in 328 ms"
+      "detail": "HTTP 200, 19 KB in 458 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 139 ms"
+      "detail": "HTTP 200, 148 KB in 59 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 19 ms"
+      "detail": "HTTP 200, 156 KB in 15 ms"
     },
     {
       "name": "Meta Platforms filings list",
@@ -40,67 +40,67 @@
       "name": "Aspen Neuroscience, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/2124080/000212408026000003/index.json",
       "ok": true,
-      "detail": "HTTP 200, 3 KB in 179 ms"
+      "detail": "HTTP 200, 3 KB in 37 ms"
     },
     {
       "name": "Aspen Neuroscience, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/2124080/000212408026000003/na-ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 128 KB in 50 ms"
+      "detail": "HTTP 200, 128 KB in 26 ms"
     },
     {
       "name": "POWERCOMPUTE, INC. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1640384/000119312526492688/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 101 ms"
+      "detail": "HTTP 200, 1 KB in 23 ms"
     },
     {
       "name": "POWERCOMPUTE, INC. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1640384/000119312526492688/lmfa-ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 29 KB in 52 ms"
+      "detail": "HTTP 200, 29 KB in 32 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 83 ms"
+      "detail": "HTTP 200, 3,175 KB in 26 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 25 ms"
+      "detail": "HTTP 200, 4,447 KB in 21 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 29 ms"
+      "detail": "HTTP 200, 2,745 KB in 22 ms"
     },
     {
       "name": "Aspen Neuroscience, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002124080.json",
       "ok": true,
-      "detail": "HTTP 200, 83 KB in 22 ms"
+      "detail": "HTTP 200, 83 KB in 23 ms"
     },
     {
       "name": "POWERCOMPUTE, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001640384.json",
       "ok": true,
-      "detail": "HTTP 200, 1,629 KB in 178 ms"
+      "detail": "HTTP 200, 1,629 KB in 305 ms"
     },
     {
       "name": "Quantum Space, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002145371.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 97 ms"
+      "detail": "HTTP 200, 1 KB in 77 ms"
     },
     {
       "name": "IDT CORP company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001005731.json",
       "ok": true,
-      "detail": "HTTP 200, 3,334 KB in 249 ms"
+      "detail": "HTTP 200, 3,334 KB in 292 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -112,25 +112,25 @@
       "name": "VIRCO MFG CORPORATION company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000751365.json",
       "ok": true,
-      "detail": "HTTP 200, 2,660 KB in 222 ms"
+      "detail": "HTTP 200, 2,660 KB in 23 ms"
     },
     {
       "name": "Toll Brothers, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000794170.json",
       "ok": true,
-      "detail": "HTTP 200, 3,693 KB in 74 ms"
+      "detail": "HTTP 200, 3,693 KB in 24 ms"
     },
     {
       "name": "BRADY CORP company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000746598.json",
       "ok": true,
-      "detail": "HTTP 200, 3,454 KB in 276 ms"
+      "detail": "HTTP 200, 3,454 KB in 32 ms"
     },
     {
       "name": "KEWAUNEE SCIENTIFIC CORP /DE/ company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000055529.json",
       "ok": true,
-      "detail": "HTTP 200, 2,713 KB in 368 ms"
+      "detail": "HTTP 200, 2,713 KB in 216 ms"
     }
   ],
   "files": [
